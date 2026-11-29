@@ -391,6 +391,9 @@ footer img{
         justify-content: space-between;
         padding: 10px 1px;
     }
+    .barra{
+        width: 75vw;
+    }
     #boo{
         display: none;
     }
@@ -474,7 +477,7 @@ footer img{
     .caixas{
         display: grid;
         grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
+        gap: 10px;
     }
     
     .carrossel{
