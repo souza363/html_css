@@ -311,7 +311,7 @@ footer img{
     text-align: end;
     
 }
-.fbotao{
+.botao-submit{
     padding: 15px;
     color: #111927;
     width: 100;
@@ -320,10 +320,25 @@ footer img{
     border: none;
     transition: 0.3s;
 }
-.fbotao:hover{
+.botao-submit:hover{
     background-color: #e0e9f8;
 }
-.fbotao:active{
+.botao-submit:active{
+    background-color: #77aafc;
+}
+.botao-reset{
+    padding: 15px;
+    color: #111927;
+    width: 100;
+    border-radius: 9px;
+    background-color: #77aafc;
+    border: none;
+    transition: 0.3s;
+}
+.botao-reset:hover{
+    background-color: #e0e9f8;
+}
+.botao-reset:active{
     background-color: #77aafc;
 }
 
@@ -494,5 +509,4 @@ footer img{
     .inicio-contato p{
         font-size: 13px;
     }
-
 }
