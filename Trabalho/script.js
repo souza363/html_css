@@ -4,6 +4,7 @@ let slide = document.querySelector(".carrossel-slides")
 
 botaoAbrir.addEventListener("click", function(){
     menuDeslize.classList.toggle("ativado")
+    botaoAbrir.classList.toggle("ativado")
 })
 
 function passarSlide(){

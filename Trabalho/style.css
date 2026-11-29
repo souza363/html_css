@@ -75,6 +75,9 @@ header{
     font-weight: bold;
     font-size: 40px;
 }
+#h1-2{
+    display: none;
+    }
 .menu{
     list-style: none;
     display: flex;
@@ -119,29 +122,27 @@ input::placeholder{
     text-align: center;  
     color: #081020;
 }
-
 .carrossel{
     width: 100%;
-    max-width: 60vw;
-    /*height: 562px;*/
+    max-width: 75vw;
     overflow: hidden;
+    margin: auto;
     border-radius: 12px;
     box-shadow: 0 12px 30px #00000059;
-    margin: auto;
+    margin-bottom: 30px;
 }
 .carrossel-slides{
     display: flex;
     align-items: center;
 }
 .carrossel-slides img{
-    width: 60vw;
+    width: 75vw;
 }
 
 #h2-1{
-    margin-top: 30px;
-    margin-left: 50px;
-    padding: 16px;
+    text-align: center;
     color: #3882F6;
+
 }
 
 .caixas{
@@ -223,6 +224,9 @@ footer{
     display: flex;
     justify-content: space-between;
 
+}
+footer{
+    font-size: 14px;
 }
 footer img{
     width: 50px;
@@ -384,8 +388,21 @@ footer img{
         height: 3px;
         padding: 2px;
         border-radius: 2px;
-
+        transition: 0.3s;
     }
+    .botao-abrir.ativado #s1{
+        transform: rotate(135deg);
+        transition: 0.6s;
+    }
+    .botao-abrir.ativado #s2{
+        transform: rotate(-135deg);
+        transition: 0.3s;
+        margin-top: -7px;
+    }
+    .botao-abrir.ativado #s3{
+        display: none;
+    }
+
     .logo a{
         font-size: 25px;
     }
@@ -394,6 +411,7 @@ footer img{
     nav{
         display: flex;
         flex-direction: column;
+        justify-content: space-between;
         background-color: #7aa0da;
         position: fixed;
         width: 280px;
@@ -413,10 +431,6 @@ footer img{
         transform: translateX(0);
         visibility: visible;
     }
-    .nav.fechado{
-        transform: translateX(100%);
-        visibility: hidden;
-    }
     .menu{
         display: flex;
         flex-direction: column;
@@ -433,6 +447,7 @@ footer img{
     }
     .caixa{
         padding: 10px;
+        height: 250px;
     }
     .caixas{
         display: grid;
@@ -440,26 +455,30 @@ footer img{
         gap: 12px;
     }
     
-    #h2-1{
-        text-align: center;
-        margin-top: 30px;
-        margin-left: 0;
-        padding: 0;
-    }
     .carrossel{
-        width: 100%;
-        max-width: 80vw;
-        /*height: 562px;*/
-        overflow: hidden;
-        border-radius: 12px;
-        box-shadow: 0 12px 30px #00000059;
-        margin: auto;
+        max-width: 90vw;
     }
     .carrossel-slides{
         display: flex;
         align-items: center;
     }
     .carrossel-slides img{
-        width: 80vw;
+        width: 90vw;
+    }
+    #h1-2{
+        display: block;
+        color: #f3f3f3;
+        text-align: center;
+    }
+    footer{
+        font-size: 10px;
+    }
+    footer img{
+        width: 40px;
+    }
+    .direitos{
+        display: flex;
+        align-items: center;
+        gap: 0px;
     }
 }
