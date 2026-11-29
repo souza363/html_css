@@ -1,7 +1,7 @@
 let botaoAbrir = document.querySelector(".botao-abrir")
 let menuDeslize = document.querySelector(".nav")
 let slide = document.querySelector(".carrossel-slides")
-let botaoEnvio = document.querySelector(".botao-submit")
+let form = document.querySelector(".form")
 
 botaoAbrir.addEventListener("click", function(){
     menuDeslize.classList.toggle("ativado")
@@ -21,6 +21,7 @@ function passarSlide(){
 
 setInterval(passarSlide, 3000)
 
-botaoEnvio.addEventListener("click", function(){
+form.addEventListener("submit", function(evento){
+    evento.preventDefault
     alert("Formulário enviado")
 })

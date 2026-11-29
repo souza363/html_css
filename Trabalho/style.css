@@ -320,13 +320,13 @@ footer img{
     border: none;
     transition: 0.3s;
 }
-.botao-submit:hover{
+.fbotao:hover{
     background-color: #e0e9f8;
 }
-.botao-submit:active{
+.fbotao:active{
     background-color: #77aafc;
 }
-.botao-reset{
+.fbotao{
     padding: 15px;
     color: #111927;
     width: 100;
@@ -335,10 +335,10 @@ footer img{
     border: none;
     transition: 0.3s;
 }
-.botao-reset:hover{
+.fbotao:hover{
     background-color: #e0e9f8;
 }
-.botao-reset:active{
+.fbotao:active{
     background-color: #77aafc;
 }
 
