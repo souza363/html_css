@@ -2,7 +2,7 @@ body{
     background-color: #081020;
     margin: 0;
     padding: 0px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 /*MENU DO SITE*/
 
@@ -70,7 +70,7 @@ header{
     width: 60px;
 }
 .cabeca a{
-    color: #fffbf6;
+    color: #fff;
     text-decoration: none;
     font-weight: bold;
     font-size: 40px;
@@ -256,96 +256,180 @@ footer img{
 .inicio-contato{
     color: #f3f3f3;
     text-align: center;
+    padding: 0 20px;
+    margin-bottom: 24px;
 }
-.formulario{
-    display: block;
-    color: #f3f3f3;
-    padding: 50px;
-    border-radius: 30px;
-    border: solid #1b2b46;
+
+.inicio-contato h1{
+    color: #77aafc;
+    margin-bottom: 8px;
+}
+
+.inicio-contato p{
+    color: #a9cdff;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.canais-contato{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    padding: 0 20px;
+}
+
+.cartao-contato{
     background-color: #111927;
-    margin: auto;
-    width: 800px;
+    border: 2px solid #1b2b46;
+    border-radius: 15px;
+    padding: 18px;
+    text-align: center;
+    color: #f3f3f3;
+    transition: 0.25s ease;
 }
+
+.cartao-contato:hover{
+    border-color: #3882F6;
+    transform: translateY(-3px);
+}
+
+.cartao-contato h3{
+    margin: 0 0 6px;
+    color: #77aafc;
+}
+
+.cartao-contato p{
+    margin: 0;
+    color: #a9cdff;
+}
+
+.formulario{
+    color: #f3f3f3;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #1b2b46;
+    background-color: #111927;
+    margin: 0 auto;
+    max-width: 800px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.linha-formulario{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.campo-formulario{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.campo-formulario label{
+    font-weight: bold;
+    color: #a9cdff;
+    margin-bottom: 6px;
+}
+
 #nome{
     background-color: #f3f3f3;
-    padding: 10px;
+    color: #081020;
+    padding: 12px 14px;
     border-radius: 9px;
+    border: 2px solid transparent;
     width: 100%;
-    margin-top: 5px;
-    margin-bottom: 15px;
-    outline: none;
-}
-#email{
-    background-color: #f3f3f3;
-    padding: 10px;
-    border-radius: 9px;
-    margin-top: 5px;
-    margin-bottom: 15px;
-    width: 100%;
-    outline: none;
-}
-#telefone{
-    background-color: #f3f3f3;
-    padding: 10px;
-    border-radius: 9px;
-    margin-top: 5px;
-    margin-bottom: 15px;
-    width: 100%;
-    outline: none;
-}
-#assunto{
-    background-color: #f3f3f3;
-    padding: 10px;
-    border-radius: 9px;
-    margin-top: 5px;
-    margin-bottom: 15px;
-    width: 100%;
-    text-align: center;
+    box-sizing: border-box;
     outline: none;
 }
 #mensagem{
     background-color: #f3f3f3;
-    padding: 6px;
+    color: #081020;
+    padding: 12px 14px;
     border-radius: 9px;
-    margin-top: 5px;
-    margin-bottom: 15px;
+    border: 2px solid transparent;
     width: 100%;
+    box-sizing: border-box;
     outline: none;
 }
+#email{
+    background-color: #f3f3f3;
+    color: #081020;
+    padding: 12px 14px;
+    border-radius: 9px;
+    border: 2px solid transparent;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+}
+#telefone{
+    background-color: #f3f3f3;
+    color: #081020;
+    padding: 12px 14px;
+    border-radius: 9px;
+    border: 2px solid transparent;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+}
+
+#assunto{
+    background-color: #f3f3f3;
+    color: #081020;
+    padding: 12px 14px;
+    border-radius: 9px;
+    border: 2px solid transparent;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    cursor: pointer;
+}
+
+.status-formulario{
+    margin: 0 0 14px;
+    font-weight: bold;
+    color: #77aafc;
+    height: 10px;
+}
+
 .formulario-botao{
-    text-align: end;
-    
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
 }
-.botao-submit{
-    padding: 15px;
-    color: #111927;
-    width: 100;
-    border-radius: 9px;
-    background-color: #77aafc;
-    border: none;
-    transition: 0.3s;
-}
-.fbotao:hover{
-    background-color: #e0e9f8;
-}
-.fbotao:active{
-    background-color: #77aafc;
-}
+
 .fbotao{
-    padding: 15px;
-    color: #111927;
-    width: 100;
+    padding: 12px 24px;
+    color: #f3f3f3;
     border-radius: 9px;
-    background-color: #77aafc;
+    background-color: #3882F6;
     border: none;
-    transition: 0.3s;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
 }
+
 .fbotao:hover{
-    background-color: #e0e9f8;
+    background-color: #2563eb;
+    transform: scale(1.02);
 }
+
 .fbotao:active{
-    background-color: #77aafc;
+    background-color: #1c71fa;
+}
+
+.fbotao-limpar{
+    background-color: #1b2b46;
+    color: #a9cdff;
+    border: 1px solid #3882F6;
+}
+
+.fbotao-limpar:hover{
+    background-color: #1E293B;
+    color: #f3f3f3;
 }
 
 /*PÁGINA SOBRE*/
@@ -356,6 +440,7 @@ footer img{
 }
 .sobre-o-site > h1{
     color: #77aafc;
+    text-align: center;
 }
 .sobre1{
     background-color: #111927;
@@ -382,6 +467,7 @@ footer img{
     padding: 30px;
     border-radius: 10px;
     border: solid #1b2b46;
+    text-align: justify;
 }
 
 @media (max-width: 768px){
@@ -436,7 +522,7 @@ footer img{
         display: flex;
         flex-direction: column;
         justify-content: space-around;
-        background-color: #99bcf0dc;
+        background-color: #99bcf0c5;
         backdrop-filter: blur(20px);
         position: fixed;
         width: 280px;
@@ -506,17 +592,29 @@ footer img{
         align-items: center;
         gap: 0px;
     }
+    .canais-contato{
+        grid-template-columns: 1fr;
+    }
+    .linha-formulario{
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
     .formulario{
-        display: block;
-        color: #f3f3f3;
-        padding: 50px;
-        border-radius: 30px;
-        border: solid #1b2b46;
-        background-color: #111927;
-        margin: auto;
-        width: 65vw;
+        padding: 24px 18px;
+        width: 90vw;
+    }
+    .formulario-botao{
+        flex-direction: column-reverse;
+    }
+    .fbotao{
+        width: 100%;
     }
     .inicio-contato p{
         font-size: 13px;
+    }
+    .sobre-o-site2{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
     }
 }
